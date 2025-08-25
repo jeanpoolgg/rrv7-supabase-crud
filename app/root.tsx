@@ -51,8 +51,8 @@ export default function App() {
             RRV7 CRUD
           </NavLink>
           <div className="space-x-4">
-            <NavLink to="/" className="text-gray-600" >Items</NavLink>
-            <NavLink to="/new" className="text-gray-600" >New Item</NavLink>
+            <NavLink to="/" className={({isActive}) => isActive ? "text-indigo-600" : "text-gray-600" } >Items</NavLink>
+            <NavLink to="/new" className={({isActive}) => isActive ? "text-indigo-600" : "text-gray-600" } >New Item</NavLink>
           </div>
         </div>
       </nav>

@@ -31,8 +31,8 @@ const items = ({ loaderData: { items, error } }: Route.ComponentProps) => {
                 <ul className="grid gap-4">
                     {items!.map((item) => (
 
-                        <li className="bg-white shadow-md rounded-xl p-5 hover:shadow-lg transition-shadow">
-                            <Link to={"/"} key={item.title}>
+                        <li key={item.id} className="bg-white shadow-md rounded-xl p-5 hover:shadow-lg transition-shadow">
+                            <Link to={`items/${item.id}`} key={item.title}>
                                 <span className="block text-lg font-semibold text-indigo-600">{item.title}</span>
                                 <p className="text-gray-600 mt-2">{item.description}</p>
                             </Link>
